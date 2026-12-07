@@ -14,7 +14,7 @@ public class LoginPage {
 
 	public void m3()
 	{
-		Sysytem.out.println("This is m3 method");
+		System.out.println("This is m3 method");
 	}
 
 }
