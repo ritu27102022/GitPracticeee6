@@ -6,6 +6,7 @@ public class A {
 	{
 		
 		System.out.println("hello");
+		System.out.println("Welcome to our 1st project");
 		
 		
 		
