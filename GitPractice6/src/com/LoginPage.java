@@ -12,4 +12,9 @@ public class LoginPage {
 		System.out.println("This is m2 method");
 	}
 
+	public void m3()
+	{
+		Sysytem.out.println("This is m3 method");
+	}
+
 }
